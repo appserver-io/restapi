@@ -92,6 +92,6 @@ class SchemaWrapper implements SchemaWrapperInterface
      */
     public function hasCollectionFormat($collectionFormat)
     {
-        return strcasecmp($this->getCollectionFormat(), $collectionFormat) === 0 ? true : false;
+        return strcasecmp((string) $this->getCollectionFormat(), $collectionFormat) === 0 ? true : false;
     }
 }

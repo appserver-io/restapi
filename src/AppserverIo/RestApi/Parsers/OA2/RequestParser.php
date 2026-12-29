@@ -143,7 +143,7 @@ class RequestParser implements RequestParserInterface
             // load the value from the request
             if ($param = $servletRequest->getParameter($parameter->getName())) {
                 // extract the values by parsing them as CSV string
-                return str_getcsv($param);
+                return str_getcsv($param, ',', '"', '\\');
             }
 
             // return an empty array
@@ -191,7 +191,7 @@ class RequestParser implements RequestParserInterface
     protected function processIntegerParameter(HttpServletRequestInterface $servletRequest, ParameterWrapperInterface $parameter)
     {
         if ($value = $servletRequest->getParameter($parameter->getName(), FILTER_VALIDATE_INT)) {
-            return (integer) $value;
+            return (int) $value;
         }
     }
 
@@ -231,7 +231,7 @@ class RequestParser implements RequestParserInterface
 
                 // cast the value depending on the specified type
                 if ($parameter->getType() === 'integer') {
-                    $parameters[] = (integer) $value;
+                    $parameters[] = (int) $value;
                 } elseif ($parameter->getType() === 'float') {
                     $parameters[] = (float) $value;
                 } else {

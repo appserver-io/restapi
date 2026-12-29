@@ -131,7 +131,7 @@ class OperationWrapper implements OperationWrapperInterface
 
         // remove the surrounding braces
         array_walk($pathVariables, function (&$pathVariable) {
-            $pathVariable = stripslashes(str_replace(array('{', '}'), null, $pathVariable));
+            $pathVariable = stripslashes(str_replace(array('{', '}'), '', $pathVariable));
         });
 
         // set the found path variables
