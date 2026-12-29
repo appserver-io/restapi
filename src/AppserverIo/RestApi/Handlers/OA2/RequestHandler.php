@@ -276,7 +276,7 @@ class RequestHandler implements RequestHandlerInterface
 
                     // if yes, encode it and append it to the body stream
                     $servletResponse->appendBodyStream($this->serialize($servletRequest, $result));
-                } catch (\Exception $e) {
+                } catch (\Throwable $e) {
                     // log the error
                     \error($e);
 

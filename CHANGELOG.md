@@ -1,3 +1,17 @@
+# Version 3.0.0
+
+## Bugfixes
+
+* None
+
+## Features
+
+* Compatibility with PHP 8 (requires at least 8.2)
+* Update to jms/serializer 3, which writes dates as RFC 3339 (+02:00 instead of +0200) and keeps the trailing zero of floats (1.0 instead of 1)
+* ObjectConstructor matches the signature of the ObjectConstructorInterface of jms/serializer 3
+* Update to zircote/swagger-php 2.1, the annotations are the same
+* Handle \Throwable instead of \Exception only, ResponseFactoryInterface::createResponse() expects a \Throwable
+
 # Version 2.0.0
 
 ## Bugfixes

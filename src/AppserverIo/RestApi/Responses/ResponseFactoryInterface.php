@@ -40,9 +40,9 @@ interface ResponseFactoryInterface
      *
      * @param \AppserverIo\RestApi\Handlers\RequestHandlerInterface   $requestHandler   The actual request handler instance
      * @param \AppserverIo\RestApi\Wrappers\OperationWrapperInterface $operationWrapper The operation wrapper to create the response for
-     * @param \Exception                                              $e                The exception to initialize the resonse with
+     * @param \Throwable                                              $e                The exception to initialize the resonse with
      *
      * @return \AppserverIo\RestApi\Responses\ResponseInterface The response instance
      */
-    public function createResponse(RequestHandlerInterface $requestHandler, OperationWrapperInterface $operationWrapper, \Exception $e);
+    public function createResponse(RequestHandlerInterface $requestHandler, OperationWrapperInterface $operationWrapper, \Throwable $e);
 }

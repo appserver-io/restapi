@@ -3,9 +3,7 @@
 [![Latest Stable Version](https://poser.pugx.org/appserver-io/restapi/v/stable.png)](https://packagist.org/packages/appserver-io/restapi)
  [![Total Downloads](https://poser.pugx.org/appserver-io/restapi/downloads.png)](https://packagist.org/packages/appserver-io/restapi)
  [![License](https://poser.pugx.org/appserver-io/restapi/license.png)](https://packagist.org/packages/appserver-io/restapi)
- [![Build Status](https://travis-ci.org/appserver-io/restapi.png)](https://travis-ci.org/appserver-io/restapi)
- [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/appserver-io/restapi/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/appserver-io/restapi/?branch=master)
- [![Code Coverage](https://scrutinizer-ci.com/g/appserver-io/restapi/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/appserver-io/restapi/?branch=master)
+ [![Tests](https://github.com/appserver-io/restapi/actions/workflows/tests.yml/badge.svg)](https://github.com/appserver-io/restapi/actions/workflows/tests.yml)
 
 ## Introduction
 
